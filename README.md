@@ -1,5 +1,5 @@
 # 中小学电子课本下载器
-一个电子课本下载器，针对全国中小学电子https://basic.smartedu.cn/ 中的教材下载设定
+一个电子课本下载器，针对全国中小学电子https://basic.smartedu.cn/ 中的教材，可下载到本地。
 
 #自动获取accesstoken，全程自动获取。
 
